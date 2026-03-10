@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Inovasi Gyoza Kulit Buah Naga</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(180deg,#f6f0ff,#efe5ff,#ffffff);
+color:#333;
+scroll-behavior:smooth;
+}
+
+/* HERO */
+
+.hero{
+height:560px;
+background:url("buahnaga.jpeg") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+padding:20px;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,rgba(90,0,120,0.75),rgba(170,70,255,0.6));
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+color:white;
+max-width:700px;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:54px;
+margin-bottom:15px;
+letter-spacing:1px;
+}
+
+.hero p{
+font-size:18px;
+opacity:0.9;
+}
+
+/* SECTION */
+
+.section{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:70px;
+padding:100px 10%;
+flex-wrap:wrap;
+
+background:rgba(255,255,255,0.6);
+backdrop-filter:blur(10px);
+border-radius:25px;
+margin:70px 6%;
+
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.section img{
+width:420px;
+max-width:100%;
+border-radius:20px;
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+transition:0.5s;
+}
+
+.section img:hover{
+transform:scale(1.05);
+}
+
+.text{
+max-width:520px;
+font-size:18px;
+line-height:1.8;
+text-align:justify;
+}
+
+.text h2{
+font-family:'Playfair Display',serif;
+color:#6a0dad;
+margin-bottom:15px;
+font-size:32px;
+}
+
+/* BENEFITS */
+
+.benefits{
+padding:110px 10%;
+text-align:center;
+background:linear-gradient(135deg,#efe5ff,#ffffff);
+}
+
+.benefits h2{
+font-family:'Playfair Display',serif;
+font-size:36px;
+color:#6a0dad;
+margin-bottom:60px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+}
+
+/* CARD */
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 15px 30px rgba(0,0,0,0.15);
+transition:0.4s;
+border-top:6px solid #c77dff;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+.card h3{
+color:#7b2cbf;
+margin-bottom:10px;
+}
+
+/* FLOAT BUTTON */
+
+.float{
+position:fixed;
+bottom:30px;
+right:30px;
+background:linear-gradient(90deg,#7b2cbf,#c77dff);
+color:white;
+padding:16px 26px;
+border-radius:35px;
+font-size:16px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+cursor:pointer;
+animation:float 2s infinite alternate;
+}
+
+@keyframes float{
+from{transform:translateY(0)}
+to{transform:translateY(-10px)}
+}
+
+/* FOOTER */
+
+footer{
+background:linear-gradient(90deg,#6a0dad,#9d4edd);
+color:white;
+text-align:center;
+padding:25px;
+margin-top:80px;
+font-size:14px;
+}
+
+/* MOBILE */
+
+@media (max-width:768px){
+
+.hero{
+height:420px;
+background-position:center;
+background-size:cover;
+}
+
+.hero h1{
+font-size:30px;
+line-height:1.3;
+}
+
+.hero p{
+font-size:15px;
+padding:0 10px;
+}
+
+.section{
+flex-direction:column;
+padding:60px 25px;
+gap:30px;
+margin:40px 20px;
+}
+
+.section img{
+width:100%;
+max-width:320px;
+}
+
+.text{
+font-size:16px;
+text-align:left;
+}
+
+.text h2{
+font-size:24px;
+}
+
+.benefits{
+padding:70px 25px;
+}
+
+.benefits h2{
+font-size:26px;
+}
+
+.grid{
+gap:20px;
+}
+
+.card{
+padding:22px;
+}
+
+.float{
+bottom:20px;
+right:20px;
+font-size:14px;
+padding:12px 18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>GYOZA KULIT BUAH NAGA</h1>
+<p>Inovasi camilan sehat dari pemanfaatan kulit buah naga</p>
+</div>
+
+</section>
+
+<section class="section">
+
+<img src="recycle.jpeg">
+
+<div class="text">
+
+<h2>Pemanfaatan Kulit Buah Naga</h2>
+
+<p>
+Selama ini banyak orang hanya menikmati daging buah naga, lalu kulitnya langsung dibuang. Padahal, kulit buah naga memiliki berbagai kandungan nutrisi yang bermanfaat bagi kesehatan.
+</p>
+
+<p>
+Dengan memanfaatkannya sebagai bahan makanan, kita tidak hanya menciptakan inovasi produk tetapi juga membantu mengurangi limbah makanan.
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<img src="gyoza.jpeg">
+
+<div class="text">
+
+<h2>Produk Inovasi Gyoza</h2>
+
+<p>
+Produk yang kami kembangkan adalah <b>Gyoza Kulit Buah Naga</b>, yaitu camilan sehat dengan tambahan kulit buah naga pada adonan kulit gyoza.
+</p>
+
+<p>
+Kulit buah naga memberikan warna ungu alami yang menarik sekaligus menambah kandungan nutrisi pada makanan.
+</p>
+
+<p>
+Gyoza ini diisi dengan daging ayam yang gurih dan keju lumer sehingga menghasilkan perpaduan rasa yang lezat, creamy, dan disukai berbagai kalangan.
+</p>
+
+<p>
+Produk ini juga dilengkapi dengan saus spesial berbahan dasar kulit buah naga yang memberikan rasa pedas segar dan menjadi ciri khas dari produk kami.
+</p>
+
+</div>
+
+</section>
+
+<section class="benefits">
+
+<h2>Kandungan dan Manfaat Kulit Buah Naga</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Vitamin C</h3>
+<p>Meningkatkan daya tahan tubuh.</p>
+</div>
+
+<div class="card">
+<h3>Antioksidan</h3>
+<p>Melindungi sel tubuh dari radikal bebas.</p>
+</div>
+
+<div class="card">
+<h3>Serat</h3>
+<p>Membantu melancarkan pencernaan.</p>
+</div>
+
+<div class="card">
+<h3>Betasianin</h3>
+<p>Pigmen alami warna merah keunguan yang kaya antioksidan.</p>
+</div>
+
+<div class="card">
+<h3>Flavonoid</h3>
+<p>Membantu melawan peradangan.</p>
+</div>
+
+<div class="card">
+<h3>Senyawa Fenolik</h3>
+<p>Mendukung perlindungan sel tubuh.</p>
+</div>
+
+</div>
+
+</section>
+
+<div class="float" onclick="window.open('https://forms.gle/Ygz6s57MQ9NZG8eb8','_blank')">
+Isi Feedback
+</div>
+
+<footer>
+© 2026 Inovasi Gyoza Kulit Buah Naga
+</footer>
+
+<script>
+
+const sections=document.querySelectorAll(".section");
+
+window.addEventListener("scroll",()=>{
+
+sections.forEach(sec=>{
+
+const top=window.scrollY;
+const offset=sec.offsetTop-500;
+
+if(top>offset){
+sec.classList.add("show");
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
